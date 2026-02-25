@@ -1,31 +1,47 @@
 # Python Turtle Games Collection
 
-A collection of interactive games developed using the Python Turtle graphics library. This repository demonstrates the application of Object-Oriented Programming (OOP) principles, class inheritance, and real-time game logic.
+A collection of interactive games and applications built with Python's Turtle graphics. This repository showcases Object-Oriented Programming, real-time game loops, and data-driven application logic.
 
 ## Project Structure
 
-The repository is organized into subdirectories, each containing a standalone game.
+Each directory contains a standalone project with its own logic and assets.
 
 ### 1. Pong Game
-A classic implementation of the arcade game Pong.
-- Core features: Two-player functionality, collision detection logic, and dynamic scoring.
-- Components: Ball mechanics, paddle movement, and scoreboard management.
+A classic arcade implementation.
+- **Key Features:** Two-player local multiplayer, precise collision physics, and dynamic score tracking.
+- **OOP implementation:** Separate classes for the ball, paddles, and scoreboard.
 
 ### 2. Turtle Crossing
-A capstone project inspired by the classic Frogger game.
-- Core features: Randomized traffic generation, increasing difficulty levels, and collision management.
-- Components: Player movement, automated car management, and level tracking.
+A "Frogger-style" capstone project.
+- **Key Features:** Increasing difficulty levels, randomized car generation, and collision management.
+- **Logic:** Demonstrates class inheritance and complex automated movement logic.
 
-## Upcoming Updates
-- Turtle Race: A randomized simulation with user interaction.
-- U.S. States Game: A geography-based quiz utilizing the Pandas library for data handling.
+### 3. Turtle Race
+A randomized simulation with user interaction.
+- **Key Features:** Multi-instance object management and a user betting system.
+- **Technical Highlight:** Efficient use of loops to manage multiple independent Turtle objects simultaneously.
+
+### 4. U.S. States Game
+A data-driven geography quiz.
+- **Key Features:** Interactive map interface, real-time score tracking, and a "learning mode" that exports missing states to a CSV file.
+- **Technical Highlight:** Integration of the **Pandas** library for CSV data manipulation and coordinate-based text rendering.
+
+
+
+## Technical Highlights
+- **Object-Oriented Programming:** Extensive use of classes and inheritance to keep code modular and dry.
+- **Data Persistence:** Reading and writing to external files (.csv) to save user progress.
+- **Event Handling:** Capturing user input via keyboard and screen text prompts.
 
 ## Requirements
-- Python 3.x
-- Pandas library (required for the U.S. States Game)
+- **Python 3.x**
+- **Pandas** (Required for the U.S. States Game)
 
 ## Installation and Execution
 1. Clone the repository to your local machine.
-2. Navigate to the specific game directory.
-3. Execute the main script:
+2. Install necessary dependencies:
+   ```bash
+   pip install pandas
+3. Navigate to the specific game directory.
+4. Execute the main script:
    python main.py
